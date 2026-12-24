@@ -20,10 +20,10 @@ Run these PowerShell commands from the repository root. Set `VIVADO_BIN` as show
 
 ```powershell
 python scripts/regression.py top_nexys_a7_tb
-$demoTcl = (Resolve-Path scripts/demo_wave.tcl).Path.Replace([char]92, [char]47)
+Copy-Item scripts/demo_wave.tcl build/regression/top_nexys_a7_tb/
 Push-Location build/regression/top_nexys_a7_tb
 try {
-    & "$env:VIVADO_BIN/xsim.bat" top_nexys_a7_tb -gui -tclbatch $demoTcl
+    & "$env:VIVADO_BIN/xsim.bat" top_nexys_a7_tb -gui -tclbatch demo_wave.tcl
 } finally {
     Pop-Location
 }

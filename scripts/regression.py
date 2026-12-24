@@ -22,9 +22,8 @@ def run_test(test, bin_dir):
         shutil.copyfile(image, work / image.name)
     simulation_args = [name, "-runall"]
     if name == "riscv_cpu_tb":
-        simulation_args = [
-            name, "-tclbatch", (ROOT / "scripts" / "cpu_wave.tcl").as_posix(), "-wdb", "cpu.wdb"
-        ]
+        shutil.copyfile(ROOT / "scripts" / "cpu_wave.tcl", work / "cpu_wave.tcl")
+        simulation_args = [name, "-tclbatch", "cpu_wave.tcl", "-wdb", "cpu.wdb"]
     commands = (
         ("compile", "xvlog", ["-sv", *map(str, RTL), str(test)]),
         ("elaborate", "xelab", ["-debug", "typical", name, "-s", name]),
