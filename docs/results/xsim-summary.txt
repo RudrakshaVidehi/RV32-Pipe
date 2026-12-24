@@ -1,0 +1,17 @@
+alu_input_mux_tb PASS
+alu_tb PASS
+branch_control_tb PASS
+data_memory_tb PASS
+decoder_tb PASS
+ex_mem_register_tb PASS
+forwarding_unit_tb PASS
+hazard_detection_tb PASS
+id_ex_register_tb PASS
+if_id_register_tb PASS
+imm_gen_tb PASS
+instruction_memory_tb PASS
+mem_wb_register_tb PASS
+pc_tb PASS
+register_file_tb PASS
+riscv_cpu_tb PASS
+top_nexys_a7_tb PASS

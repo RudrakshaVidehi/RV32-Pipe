@@ -1,0 +1,8 @@
+* text=auto
+*.sv text
+*.tcl text
+*.mem text
+*.xdc text
+*.xpr text
+*.bit binary
+*.wdb binary

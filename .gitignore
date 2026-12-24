@@ -1,0 +1,20 @@
+/build/
+/RV32-Pipe.cache/
+/RV32-Pipe.gen/
+/RV32-Pipe.hw/
+/RV32-Pipe.ip_user_files/
+/RV32-Pipe.runs/
+/RV32-Pipe.sim/
+*.jou
+*.log
+.Xil/
+
+# Local tool state and vendor licenses
+/.Xil/
+/xsim.dir/
+*.lic
+*.wdb
+*.wcfg
+*.str
+__pycache__/
+/programs/clockInfo.txt
